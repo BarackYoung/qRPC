@@ -1,3 +1,5 @@
+
+
 qRPC简介
 ------
 
@@ -30,7 +32,7 @@ qRPC是一个基于TCP协议、基于Protobuf序列化和代码生成，跨语�
 <dependency>
 <groupId>io.github.barackyoung</groupId>
 <artifactId>qrpc-core</artifactId>
-<version>1.0.0.SNAPSHOT</version>
+<version>1.0.0-SNAPSHOT</version>
 </dependency>
 ```
 
@@ -137,11 +139,6 @@ The framework has the following characteristics:
 *    Based on Protobuf serialization, it is compact, efficient, high-performance, cross language, and scalable.
 *    Define interfaces and generate code through IDL (Interface Definition Language)
 *    Cross language support for multiple languages such as Java, Go, C++, Python, etc
-
-
-
-
-
 
 
 
